@@ -1,0 +1,973 @@
+{
+  "cleaning_summary": {
+    "original_rows": 1067371,
+    "original_columns": 9,
+    "missing_values_raw": {
+      "Invoice": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "Price": 0,
+      "Customer ID": 243007,
+      "Country": 0
+    },
+    "duplicate_rows_removed": 34335,
+    "rows_after_deduplication": 1033036,
+    "cancelled_transactions": 19104,
+    "cancelled_unique_invoices": 8292,
+    "invalid_transactions_removed": 6019,
+    "missing_descriptions_filled": 0,
+    "missing_customer_ids_raw": 243007,
+    "missing_customer_ids_in_valid": 228488,
+    "identified_customer_rows": 779425,
+    "final_valid_transactions": 1007913,
+    "final_valid_unique_invoices": 40077,
+    "final_unique_customers": 5878,
+    "date_min": "2009-12-01 07:45:00",
+    "date_max": "2011-12-09 12:50:00"
+  },
+  "kpis": {
+    "total_revenue": 20476260.45,
+    "total_orders": 40077,
+    "total_units_sold": 11205148,
+    "unique_customers": 5878,
+    "unique_products": 4916,
+    "average_order_value": 510.92,
+    "avg_revenue_per_customer": 2955.9,
+    "avg_basket_size": 279.59,
+    "identified_revenue": 17374804.27,
+    "anonymous_revenue_pct": 15.15
+  },
+  "yearly_revenue": [
+    {
+      "Year": 2009,
+      "Revenue": 822483.95,
+      "Orders": 1682,
+      "UnitsSold": 425461
+    },
+    {
+      "Year": 2010,
+      "Revenue": 9833100.424,
+      "Orders": 19994,
+      "UnitsSold": 5565285
+    },
+    {
+      "Year": 2011,
+      "Revenue": 9820676.074000001,
+      "Orders": 18401,
+      "UnitsSold": 5214402
+    }
+  ],
+  "monthly_trends": [
+    {
+      "YearMonth": "2009-12",
+      "Year": 2009,
+      "Month": 12,
+      "MonthName": "December",
+      "Revenue": 822483.95,
+      "Orders": 1682,
+      "UnitsSold": 425461,
+      "ActiveDays": 21,
+      "MaxDay": 23,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": NaN
+    },
+    {
+      "YearMonth": "2010-01",
+      "Year": 2010,
+      "Month": 1,
+      "MonthName": "January",
+      "Revenue": 651155.11,
+      "Orders": 1105,
+      "UnitsSold": 390672,
+      "ActiveDays": 24,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -20.83
+    },
+    {
+      "YearMonth": "2010-02",
+      "Year": 2010,
+      "Month": 2,
+      "MonthName": "February",
+      "Revenue": 551504.73,
+      "Orders": 1201,
+      "UnitsSold": 381879,
+      "ActiveDays": 24,
+      "MaxDay": 28,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -15.3
+    },
+    {
+      "YearMonth": "2010-03",
+      "Year": 2010,
+      "Month": 3,
+      "MonthName": "March",
+      "Revenue": 830915.26,
+      "Orders": 1681,
+      "UnitsSold": 526026,
+      "ActiveDays": 27,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 50.66
+    },
+    {
+      "YearMonth": "2010-04",
+      "Year": 2010,
+      "Month": 4,
+      "MonthName": "April",
+      "Revenue": 678875.25,
+      "Orders": 1462,
+      "UnitsSold": 366705,
+      "ActiveDays": 23,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -18.3
+    },
+    {
+      "YearMonth": "2010-05",
+      "Year": 2010,
+      "Month": 5,
+      "MonthName": "May",
+      "Revenue": 657705.5,
+      "Orders": 1500,
+      "UnitsSold": 395868,
+      "ActiveDays": 24,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -3.12
+    },
+    {
+      "YearMonth": "2010-06",
+      "Year": 2010,
+      "Month": 6,
+      "MonthName": "June",
+      "Revenue": 749537.31,
+      "Orders": 1645,
+      "UnitsSold": 406820,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 13.96
+    },
+    {
+      "YearMonth": "2010-07",
+      "Year": 2010,
+      "Month": 7,
+      "MonthName": "July",
+      "Revenue": 648810.27,
+      "Orders": 1529,
+      "UnitsSold": 337895,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -13.44
+    },
+    {
+      "YearMonth": "2010-08",
+      "Year": 2010,
+      "Month": 8,
+      "MonthName": "August",
+      "Revenue": 695251.91,
+      "Orders": 1425,
+      "UnitsSold": 472380,
+      "ActiveDays": 26,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 7.16
+    },
+    {
+      "YearMonth": "2010-09",
+      "Year": 2010,
+      "Month": 9,
+      "MonthName": "September",
+      "Revenue": 921696.99,
+      "Orders": 1839,
+      "UnitsSold": 583864,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 32.57
+    },
+    {
+      "YearMonth": "2010-10",
+      "Year": 2010,
+      "Month": 10,
+      "MonthName": "October",
+      "Revenue": 1161902.22,
+      "Orders": 2301,
+      "UnitsSold": 619996,
+      "ActiveDays": 26,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 26.06
+    },
+    {
+      "YearMonth": "2010-11",
+      "Year": 2010,
+      "Month": 11,
+      "MonthName": "November",
+      "Revenue": 1464293.14,
+      "Orders": 2747,
+      "UnitsSold": 725161,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 26.03
+    },
+    {
+      "YearMonth": "2010-12",
+      "Year": 2010,
+      "Month": 12,
+      "MonthName": "December",
+      "Revenue": 821452.73,
+      "Orders": 1559,
+      "UnitsSold": 358019,
+      "ActiveDays": 20,
+      "MaxDay": 23,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -43.9
+    },
+    {
+      "YearMonth": "2011-01",
+      "Year": 2011,
+      "Month": 1,
+      "MonthName": "January",
+      "Revenue": 689811.61,
+      "Orders": 1086,
+      "UnitsSold": 387099,
+      "ActiveDays": 24,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -16.03
+    },
+    {
+      "YearMonth": "2011-02",
+      "Year": 2011,
+      "Month": 2,
+      "MonthName": "February",
+      "Revenue": 522545.56,
+      "Orders": 1100,
+      "UnitsSold": 282934,
+      "ActiveDays": 24,
+      "MaxDay": 28,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -24.25
+    },
+    {
+      "YearMonth": "2011-03",
+      "Year": 2011,
+      "Month": 3,
+      "MonthName": "March",
+      "Revenue": 716215.26,
+      "Orders": 1454,
+      "UnitsSold": 376599,
+      "ActiveDays": 27,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 37.06
+    },
+    {
+      "YearMonth": "2011-04",
+      "Year": 2011,
+      "Month": 4,
+      "MonthName": "April",
+      "Revenue": 536968.49,
+      "Orders": 1246,
+      "UnitsSold": 307953,
+      "ActiveDays": 21,
+      "MaxDay": 28,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -25.03
+    },
+    {
+      "YearMonth": "2011-05",
+      "Year": 2011,
+      "Month": 5,
+      "MonthName": "May",
+      "Revenue": 769296.61,
+      "Orders": 1681,
+      "UnitsSold": 395001,
+      "ActiveDays": 25,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 43.27
+    },
+    {
+      "YearMonth": "2011-06",
+      "Year": 2011,
+      "Month": 6,
+      "MonthName": "June",
+      "Revenue": 760547.01,
+      "Orders": 1533,
+      "UnitsSold": 388511,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -1.14
+    },
+    {
+      "YearMonth": "2011-07",
+      "Year": 2011,
+      "Month": 7,
+      "MonthName": "July",
+      "Revenue": 718076.12,
+      "Orders": 1475,
+      "UnitsSold": 399693,
+      "ActiveDays": 26,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": -5.58
+    },
+    {
+      "YearMonth": "2011-08",
+      "Year": 2011,
+      "Month": 8,
+      "MonthName": "August",
+      "Revenue": 757841.38,
+      "Orders": 1361,
+      "UnitsSold": 421020,
+      "ActiveDays": 26,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 5.54
+    },
+    {
+      "YearMonth": "2011-09",
+      "Year": 2011,
+      "Month": 9,
+      "MonthName": "September",
+      "Revenue": 1056435.19,
+      "Orders": 1837,
+      "UnitsSold": 569573,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 39.4
+    },
+    {
+      "YearMonth": "2011-10",
+      "Year": 2011,
+      "Month": 10,
+      "MonthName": "October",
+      "Revenue": 1151263.73,
+      "Orders": 2040,
+      "UnitsSold": 621029,
+      "ActiveDays": 26,
+      "MaxDay": 31,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 8.98
+    },
+    {
+      "YearMonth": "2011-11",
+      "Year": 2011,
+      "Month": 11,
+      "MonthName": "November",
+      "Revenue": 1503866.78,
+      "Orders": 2769,
+      "UnitsSold": 751377,
+      "ActiveDays": 26,
+      "MaxDay": 30,
+      "IsIncompleteMonth": false,
+      "MoMGrowthPct": 30.63
+    },
+    {
+      "YearMonth": "2011-12",
+      "Year": 2011,
+      "Month": 12,
+      "MonthName": "December",
+      "Revenue": 637808.33,
+      "Orders": 819,
+      "UnitsSold": 313613,
+      "ActiveDays": 8,
+      "MaxDay": 9,
+      "IsIncompleteMonth": true,
+      "MoMGrowthPct": -57.59
+    }
+  ],
+  "top_10_products_revenue": [
+    {
+      "StockCode": "M",
+      "Description": "Manual",
+      "Revenue": 339226.24,
+      "UnitsSold": 9629,
+      "Orders": 784,
+      "AvgUnitPrice": 394.32,
+      "RevenueSharePct": 1.66
+    },
+    {
+      "StockCode": "22423",
+      "Description": "REGENCY CAKESTAND 3 TIER",
+      "Revenue": 330590.32,
+      "UnitsSold": 26478,
+      "Orders": 3918,
+      "AvgUnitPrice": 14.19,
+      "RevenueSharePct": 1.61
+    },
+    {
+      "StockCode": "DOT",
+      "Description": "DOTCOM POSTAGE",
+      "Revenue": 309854.11,
+      "UnitsSold": 1415,
+      "Orders": 1415,
+      "AvgUnitPrice": 218.98,
+      "RevenueSharePct": 1.51
+    },
+    {
+      "StockCode": "85123A",
+      "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "Revenue": 257724.71,
+      "UnitsSold": 94203,
+      "Orders": 5365,
+      "AvgUnitPrice": 3.08,
+      "RevenueSharePct": 1.26
+    },
+    {
+      "StockCode": "85099B",
+      "Description": "JUMBO BAG RED RETROSPOT",
+      "Revenue": 180569.34,
+      "UnitsSold": 96757,
+      "Orders": 3989,
+      "AvgUnitPrice": 2.33,
+      "RevenueSharePct": 0.88
+    },
+    {
+      "StockCode": "23843",
+      "Description": "PAPER CRAFT , LITTLE BIRDIE",
+      "Revenue": 168469.6,
+      "UnitsSold": 80995,
+      "Orders": 1,
+      "AvgUnitPrice": 2.08,
+      "RevenueSharePct": 0.82
+    },
+    {
+      "StockCode": "47566",
+      "Description": "PARTY BUNTING",
+      "Revenue": 148318.28,
+      "UnitsSold": 28200,
+      "Orders": 2674,
+      "AvgUnitPrice": 5.72,
+      "RevenueSharePct": 0.72
+    },
+    {
+      "StockCode": "84879",
+      "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "Revenue": 129324.49,
+      "UnitsSold": 80082,
+      "Orders": 2807,
+      "AvgUnitPrice": 1.86,
+      "RevenueSharePct": 0.63
+    },
+    {
+      "StockCode": "POST",
+      "Description": "POSTAGE",
+      "Revenue": 125682.42,
+      "UnitsSold": 5363,
+      "Orders": 1851,
+      "AvgUnitPrice": 29.47,
+      "RevenueSharePct": 0.61
+    },
+    {
+      "StockCode": "22086",
+      "Description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+      "Revenue": 117760.29,
+      "UnitsSold": 35084,
+      "Orders": 2018,
+      "AvgUnitPrice": 3.37,
+      "RevenueSharePct": 0.58
+    }
+  ],
+  "top_10_products_quantity": [
+    {
+      "StockCode": "84077",
+      "Description": "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+      "Revenue": 24445.61,
+      "UnitsSold": 106139,
+      "Orders": 1019,
+      "AvgUnitPrice": 0.28,
+      "RevenueSharePct": 0.12
+    },
+    {
+      "StockCode": "85099B",
+      "Description": "JUMBO BAG RED RETROSPOT",
+      "Revenue": 180569.34,
+      "UnitsSold": 96757,
+      "Orders": 3989,
+      "AvgUnitPrice": 2.33,
+      "RevenueSharePct": 0.88
+    },
+    {
+      "StockCode": "21212",
+      "Description": "PACK OF 72 RETROSPOT CAKE CASES",
+      "Revenue": 51825.15,
+      "UnitsSold": 94884,
+      "Orders": 3118,
+      "AvgUnitPrice": 0.71,
+      "RevenueSharePct": 0.25
+    },
+    {
+      "StockCode": "85123A",
+      "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "Revenue": 257724.71,
+      "UnitsSold": 94203,
+      "Orders": 5365,
+      "AvgUnitPrice": 3.08,
+      "RevenueSharePct": 1.26
+    },
+    {
+      "StockCode": "22197",
+      "Description": "SMALL POPCORN HOLDER",
+      "Revenue": 79520.2,
+      "UnitsSold": 88499,
+      "Orders": 2322,
+      "AvgUnitPrice": 1.03,
+      "RevenueSharePct": 0.39
+    },
+    {
+      "StockCode": "23843",
+      "Description": "PAPER CRAFT , LITTLE BIRDIE",
+      "Revenue": 168469.6,
+      "UnitsSold": 80995,
+      "Orders": 1,
+      "AvgUnitPrice": 2.08,
+      "RevenueSharePct": 0.82
+    },
+    {
+      "StockCode": "84879",
+      "Description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "Revenue": 129324.49,
+      "UnitsSold": 80082,
+      "Orders": 2807,
+      "AvgUnitPrice": 1.86,
+      "RevenueSharePct": 0.63
+    },
+    {
+      "StockCode": "23166",
+      "Description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "Revenue": 81700.92,
+      "UnitsSold": 78033,
+      "Orders": 247,
+      "AvgUnitPrice": 1.47,
+      "RevenueSharePct": 0.4
+    },
+    {
+      "StockCode": "17003",
+      "Description": "BROCADE RING PURSE",
+      "Revenue": 14766.42,
+      "UnitsSold": 70369,
+      "Orders": 456,
+      "AvgUnitPrice": 0.3,
+      "RevenueSharePct": 0.07
+    },
+    {
+      "StockCode": "21977",
+      "Description": "PACK OF 60 PINK PAISLEY CAKE CASES",
+      "Revenue": 28081.73,
+      "UnitsSold": 56061,
+      "Orders": 1993,
+      "AvgUnitPrice": 0.71,
+      "RevenueSharePct": 0.14
+    }
+  ],
+  "customer_summary": {
+    "unique_customers": 5878,
+    "repeat_customers": 4255,
+    "one_time_customers": 1623,
+    "repeat_rate_pct": 72.39,
+    "avg_revenue_per_customer": 2955.9,
+    "avg_orders_per_customer": 6.29
+  },
+  "top_10_customers": [
+    {
+      "CustomerID": "18102",
+      "Country": "United Kingdom",
+      "Orders": 145,
+      "UnitsSold": 181645,
+      "TotalRevenue": 580987.04,
+      "AvgOrderValue": 4006.81,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "14646",
+      "Country": "Netherlands",
+      "Orders": 151,
+      "UnitsSold": 367193,
+      "TotalRevenue": 528602.52,
+      "AvgOrderValue": 3500.68,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "14156",
+      "Country": "EIRE",
+      "Orders": 156,
+      "UnitsSold": 164325,
+      "TotalRevenue": 313437.62,
+      "AvgOrderValue": 2009.22,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "14911",
+      "Country": "EIRE",
+      "Orders": 398,
+      "UnitsSold": 147972,
+      "TotalRevenue": 291420.81,
+      "AvgOrderValue": 732.21,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "17450",
+      "Country": "United Kingdom",
+      "Orders": 51,
+      "UnitsSold": 83914,
+      "TotalRevenue": 244784.25,
+      "AvgOrderValue": 4799.69,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "13694",
+      "Country": "United Kingdom",
+      "Orders": 143,
+      "UnitsSold": 188201,
+      "TotalRevenue": 195640.69,
+      "AvgOrderValue": 1368.12,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "17511",
+      "Country": "United Kingdom",
+      "Orders": 60,
+      "UnitsSold": 117174,
+      "TotalRevenue": 172132.87,
+      "AvgOrderValue": 2868.88,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "16446",
+      "Country": "United Kingdom",
+      "Orders": 2,
+      "UnitsSold": 80997,
+      "TotalRevenue": 168472.5,
+      "AvgOrderValue": 84236.25,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "16684",
+      "Country": "United Kingdom",
+      "Orders": 55,
+      "UnitsSold": 104810,
+      "TotalRevenue": 147142.77,
+      "AvgOrderValue": 2675.32,
+      "CustomerType": "Repeat"
+    },
+    {
+      "CustomerID": "12415",
+      "Country": "Australia",
+      "Orders": 28,
+      "UnitsSold": 91447,
+      "TotalRevenue": 144458.37,
+      "AvgOrderValue": 5159.23,
+      "CustomerType": "Repeat"
+    }
+  ],
+  "top_10_countries": [
+    {
+      "Country": "United Kingdom",
+      "Revenue": 17410196.12,
+      "Orders": 36535,
+      "UnitsSold": 9187753,
+      "Customers": 5350,
+      "AOV": 476.53,
+      "RevenueSharePct": 85.03
+    },
+    {
+      "Country": "EIRE",
+      "Revenue": 658767.31,
+      "Orders": 626,
+      "UnitsSold": 336329,
+      "Customers": 5,
+      "AOV": 1052.34,
+      "RevenueSharePct": 3.22
+    },
+    {
+      "Country": "Netherlands",
+      "Revenue": 554038.09,
+      "Orders": 228,
+      "UnitsSold": 383879,
+      "Customers": 22,
+      "AOV": 2429.99,
+      "RevenueSharePct": 2.71
+    },
+    {
+      "Country": "Germany",
+      "Revenue": 425019.71,
+      "Orders": 789,
+      "UnitsSold": 225154,
+      "Customers": 107,
+      "AOV": 538.68,
+      "RevenueSharePct": 2.08
+    },
+    {
+      "Country": "France",
+      "Revenue": 350456.09,
+      "Orders": 622,
+      "UnitsSold": 271901,
+      "Customers": 95,
+      "AOV": 563.43,
+      "RevenueSharePct": 1.71
+    },
+    {
+      "Country": "Australia",
+      "Revenue": 169283.46,
+      "Orders": 95,
+      "UnitsSold": 103759,
+      "Customers": 15,
+      "AOV": 1781.93,
+      "RevenueSharePct": 0.83
+    },
+    {
+      "Country": "Spain",
+      "Revenue": 108332.49,
+      "Orders": 154,
+      "UnitsSold": 50307,
+      "Customers": 41,
+      "AOV": 703.46,
+      "RevenueSharePct": 0.53
+    },
+    {
+      "Country": "Switzerland",
+      "Revenue": 100685.59,
+      "Orders": 93,
+      "UnitsSold": 52762,
+      "Customers": 22,
+      "AOV": 1082.64,
+      "RevenueSharePct": 0.49
+    },
+    {
+      "Country": "Sweden",
+      "Revenue": 91869.82,
+      "Orders": 105,
+      "UnitsSold": 88633,
+      "Customers": 19,
+      "AOV": 874.95,
+      "RevenueSharePct": 0.45
+    },
+    {
+      "Country": "Denmark",
+      "Revenue": 68580.69,
+      "Orders": 43,
+      "UnitsSold": 237471,
+      "Customers": 12,
+      "AOV": 1594.9,
+      "RevenueSharePct": 0.33
+    }
+  ],
+  "top_10_international": [
+    {
+      "Country": "EIRE",
+      "Revenue": 658767.31,
+      "Orders": 626,
+      "UnitsSold": 336329,
+      "Customers": 5,
+      "AOV": 1052.34,
+      "RevenueSharePct": 3.22
+    },
+    {
+      "Country": "Netherlands",
+      "Revenue": 554038.09,
+      "Orders": 228,
+      "UnitsSold": 383879,
+      "Customers": 22,
+      "AOV": 2429.99,
+      "RevenueSharePct": 2.71
+    },
+    {
+      "Country": "Germany",
+      "Revenue": 425019.71,
+      "Orders": 789,
+      "UnitsSold": 225154,
+      "Customers": 107,
+      "AOV": 538.68,
+      "RevenueSharePct": 2.08
+    },
+    {
+      "Country": "France",
+      "Revenue": 350456.09,
+      "Orders": 622,
+      "UnitsSold": 271901,
+      "Customers": 95,
+      "AOV": 563.43,
+      "RevenueSharePct": 1.71
+    },
+    {
+      "Country": "Australia",
+      "Revenue": 169283.46,
+      "Orders": 95,
+      "UnitsSold": 103759,
+      "Customers": 15,
+      "AOV": 1781.93,
+      "RevenueSharePct": 0.83
+    },
+    {
+      "Country": "Spain",
+      "Revenue": 108332.49,
+      "Orders": 154,
+      "UnitsSold": 50307,
+      "Customers": 41,
+      "AOV": 703.46,
+      "RevenueSharePct": 0.53
+    },
+    {
+      "Country": "Switzerland",
+      "Revenue": 100685.59,
+      "Orders": 93,
+      "UnitsSold": 52762,
+      "Customers": 22,
+      "AOV": 1082.64,
+      "RevenueSharePct": 0.49
+    },
+    {
+      "Country": "Sweden",
+      "Revenue": 91869.82,
+      "Orders": 105,
+      "UnitsSold": 88633,
+      "Customers": 19,
+      "AOV": 874.95,
+      "RevenueSharePct": 0.45
+    },
+    {
+      "Country": "Denmark",
+      "Revenue": 68580.69,
+      "Orders": 43,
+      "UnitsSold": 237471,
+      "Customers": 12,
+      "AOV": 1594.9,
+      "RevenueSharePct": 0.33
+    },
+    {
+      "Country": "Belgium",
+      "Revenue": 65387.82,
+      "Orders": 149,
+      "UnitsSold": 34768,
+      "Customers": 29,
+      "AOV": 438.84,
+      "RevenueSharePct": 0.32
+    }
+  ],
+  "cancellation_summary": {
+    "cancelled_line_items": 19104,
+    "cancelled_invoices": 8292,
+    "cancellation_rate_pct": 17.14,
+    "cancelled_value_abs": 1462797.75
+  },
+  "rfm_segments": [
+    {
+      "Segment": "Champions",
+      "Customers": 1289,
+      "CustomerSharePct": 21.93,
+      "AvgRecency": 19.7,
+      "AvgFrequency": 17.15,
+      "AvgMonetary": 9169.61,
+      "TotalRevenue": 11819626.87,
+      "RevenueSharePct": 68.03
+    },
+    {
+      "Segment": "Loyal Customers",
+      "Customers": 708,
+      "CustomerSharePct": 12.04,
+      "AvgRecency": 83.9,
+      "AvgFrequency": 7.77,
+      "AvgMonetary": 2677.45,
+      "TotalRevenue": 1895631.37,
+      "RevenueSharePct": 10.91
+    },
+    {
+      "Segment": "At Risk",
+      "Customers": 825,
+      "CustomerSharePct": 14.04,
+      "AvgRecency": 368.9,
+      "AvgFrequency": 4.94,
+      "AvgMonetary": 1927.74,
+      "TotalRevenue": 1590384.58,
+      "RevenueSharePct": 9.15
+    },
+    {
+      "Segment": "Potential Loyalists",
+      "Customers": 711,
+      "CustomerSharePct": 12.1,
+      "AvgRecency": 25.6,
+      "AvgFrequency": 2.59,
+      "AvgMonetary": 1145.29,
+      "TotalRevenue": 814304.39,
+      "RevenueSharePct": 4.69
+    },
+    {
+      "Segment": "Hibernating",
+      "Customers": 1526,
+      "CustomerSharePct": 25.96,
+      "AvgRecency": 458.7,
+      "AvgFrequency": 1.25,
+      "AvgMonetary": 429.52,
+      "TotalRevenue": 655444.68,
+      "RevenueSharePct": 3.77
+    },
+    {
+      "Segment": "Needs Attention",
+      "Customers": 652,
+      "CustomerSharePct": 11.09,
+      "AvgRecency": 109.0,
+      "AvgFrequency": 2.1,
+      "AvgMonetary": 834.04,
+      "TotalRevenue": 543791.94,
+      "RevenueSharePct": 3.13
+    },
+    {
+      "Segment": "New Customers",
+      "Customers": 167,
+      "CustomerSharePct": 2.84,
+      "AvgRecency": 29.6,
+      "AvgFrequency": 1.0,
+      "AvgMonetary": 333.06,
+      "TotalRevenue": 55620.42,
+      "RevenueSharePct": 0.32
+    }
+  ],
+  "business_insights": [
+    {
+      "title": "Strong Q4 Seasonal Revenue Concentration",
+      "finding": "Among complete calendar months, 2011-11 (November 2011) achieved the highest revenue at \u00a31,503,866.78 across 2,769 orders, compared to the lowest full month 2011-02 at \u00a3522,545.56.",
+      "why_it_matters": "Peak demand builds sharply ahead of the year-end holiday season, creating inventory and fulfilment bottlenecks if capacity is flat year-round.",
+      "action": "Scale warehouse staffing, stock top-moving SKUs 6\u20138 weeks before October, and run off-peak bundle promotions during slower Q1/Q2 months."
+    },
+    {
+      "title": "Heavy Domestic Market Concentration with High-AOV Export Pockets",
+      "finding": "United Kingdom generates \u00a317,410,196.12 (85.03% of total revenue across 36,535 orders). Outside United Kingdom, EIRE leads international markets with \u00a3658,767.31 (3.22% share, AOV \u00a31,052.34).",
+      "why_it_matters": "Over-reliance on a single domestic market exposes revenue to local economic shifts, while top export markets show strong order values.",
+      "action": "Expand localized shipping tiers and wholesale partnerships in the top 3\u20135 international markets (EIRE, Netherlands, Germany, France) to diversify revenue."
+    },
+    {
+      "title": "High Repeat Purchase Rate Among Identified Customers",
+      "finding": "Of 5,878 identified customers, 4,255 (72.39%) placed more than one order, averaging 6.29 orders and \u00a32,955.90 in lifetime spend per customer.",
+      "why_it_matters": "Retaining repeat buyers is significantly more cost-effective than acquiring new customers and drives predictable recurring wholesale/retail revenue.",
+      "action": "Launch a loyalty tier for repeat buyers and trigger automated 30-day win-back emails for one-time buyers before they churn."
+    },
+    {
+      "title": "Revenue Skew Toward Core Hero Merchandise & Operational Charges",
+      "finding": "The top 10 StockCodes out of 4,916 account for 10.28% of total revenue. Excluding operational/postage codes (M, DOT, POST), the #1 physical merchandise SKU is 22423 (REGENCY CAKESTAND 3 TIER) with \u00a3330,590.32 across 26,478 units.",
+      "why_it_matters": "Stockouts or pricing errors on top hero products immediately impact overall gross revenue, while separating postage/manual fees prevents distorted merchandise rankings.",
+      "action": "Maintain safety stock alerts for top 20 merchandise SKUs, tag non-merchandise fee codes separately in BI reports, and cross-sell accessories alongside hero items."
+    },
+    {
+      "title": "Measurable Revenue Leakage from Order Cancellations",
+      "finding": "8,292 cancelled invoices were recorded (17.14% of all attempted orders), representing \u00a31,462,797.75 in gross cancelled order value.",
+      "why_it_matters": "Cancellations distort uncleaned sales reporting and create reverse-logistics, restocking, and customer satisfaction costs.",
+      "action": "Audit the highest-cancellation SKUs and bulk B2B orders to add pre-dispatch order confirmation and stricter stock-availability checks."
+    },
+    {
+      "title": "Guest / Unidentified Transactions Limit Full Customer Tracking",
+      "finding": "15.15% of total valid revenue (\u00a33,101,456.18) comes from transactions without a recorded Customer ID.",
+      "why_it_matters": "Missing customer identifiers prevent attributing those purchases to retention cohorts, LTV, or RFM segments.",
+      "action": "Incentivize account creation or email capture at checkout with first-order perks to reduce unattributed transactions."
+    }
+  ]
+}

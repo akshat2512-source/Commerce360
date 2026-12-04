@@ -1,0 +1,28 @@
+{
+  "original_rows": 1067371,
+  "original_columns": 9,
+  "missing_values_raw": {
+    "Invoice": 0,
+    "StockCode": 0,
+    "Description": 4382,
+    "Quantity": 0,
+    "InvoiceDate": 0,
+    "Price": 0,
+    "Customer ID": 243007,
+    "Country": 0
+  },
+  "duplicate_rows_removed": 34335,
+  "rows_after_deduplication": 1033036,
+  "cancelled_transactions": 19104,
+  "cancelled_unique_invoices": 8292,
+  "invalid_transactions_removed": 6019,
+  "missing_descriptions_filled": 0,
+  "missing_customer_ids_raw": 243007,
+  "missing_customer_ids_in_valid": 228488,
+  "identified_customer_rows": 779425,
+  "final_valid_transactions": 1007913,
+  "final_valid_unique_invoices": 40077,
+  "final_unique_customers": 5878,
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00"
+}
