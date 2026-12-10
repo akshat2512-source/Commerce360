@@ -1,6 +1,17 @@
 """
 Commerce360 | Business Intelligence & Analytics
 Interactive Streamlit Dashboard for E-Commerce Sales, Customer Behaviour & RFM Intelligence.
+
+
+# Run end-to-end cleaning, EDA, RFM, SQLite DB build & SQL execution
+python run_pipeline.py
+
+# Run unit & integration checks
+python -c "from tests.test_pipeline import *; test_cleaning_and_kpis(); test_empty_filter_safety(); test_sqlite_and_queries(); print('ALL UNIT TESTS PASSED')"
+
+# Launch the Streamlit dashboard
+python -m streamlit run dashboard/app.py
+
 """
 
 from __future__ import annotations
